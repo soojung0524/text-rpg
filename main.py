@@ -5,3 +5,4 @@ def print_title():
 
 if __name__ == "__main__":
     print_title()
+    print("Loading game... Please wait.") # 이 줄 추가
